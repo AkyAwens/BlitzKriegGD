@@ -1,0 +1,25 @@
+.root {
+    -fx-background-color: #1a1a1a;
+}
+
+.menu-bar {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: white;
+}
+
+.menu, .menu-item {
+    -fx-text-fill: white;
+}
+
+.text-area {
+    -fx-control-inner-background: #111111;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
